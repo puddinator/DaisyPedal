@@ -1,0 +1,13 @@
+# Project Name
+TARGET = GuitarPedal
+
+# Sources
+CPP_SOURCES = GuitarPedal.cpp
+
+# Library Locations
+DAISYSP_DIR = ./dependencies/DaisySP
+LIBDAISY_DIR = ./dependencies/libDaisy
+
+# Core location, and generic makefile.
+SYSTEM_FILES_DIR = $(LIBDAISY_DIR)/core
+include $(SYSTEM_FILES_DIR)/Makefile
