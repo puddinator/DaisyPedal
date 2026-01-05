@@ -5,7 +5,6 @@ TARGET = GuitarPedal
 CPP_SOURCES = GuitarPedal.cpp
 
 # Library Locations
-DAISYSP_DIR = ./dependencies/DaisySP
 LIBDAISY_DIR = ./dependencies/libDaisy
 
 # Core location, and generic makefile.
